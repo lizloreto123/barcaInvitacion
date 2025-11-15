@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>¡Hola, Leo!</title>
+</head>
+<body>
+
+    <!-- Pantalla de bienvenida -->
+    <div class="splash-screen" id="splash-screen">
+        <img src="images/portada3.gif" alt="Fondo de inicio">
+        
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container" id="main-content" style="display: none;">
+        <img src="images/fondo2.jpg" class="stadium-bg">
+        <img src="images/player1.png" alt="Fondo Futbol" class="bg-image">
+        <h1>¡Hola, Leo!</h1>
+        <p>Listo pa echar chisme?</p>
+        <div class="btn">
+            <a href="si.html">SI</a>
+            <a href="no1.html">NO</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("splash-screen").addEventListener("click", function() {
+            this.style.opacity = "0"; // Desvanece la pantalla de inicio
+            setTimeout(() => {
+                this.style.display = "none"; // Oculta la pantalla después de la animación
+                document.getElementById("main-content").style.display = "block";
+            }, 800); // Espera 0.8s antes de ocultarla completamente
+        });
+    </script>
+
+</body>
+</html>
